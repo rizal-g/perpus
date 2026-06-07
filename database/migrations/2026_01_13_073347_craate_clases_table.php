@@ -11,7 +11,12 @@ return new class extends Migration
      */
     public function up(): void
     {
-        //
+        Schema::create('classes', function (Blueprint $table) {
+            $table->id();
+            $table->string('kelas', 15)->nullable();
+            $table->string('tahun_ajaran', 9)->nullable();
+            $table->timestamps();
+        });
     }
 
     /**

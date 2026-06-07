@@ -27,8 +27,6 @@ return new class extends Migration {
             $table->string('nuptk', 20)->nullable();
             $table->string('nik', 20)->nullable();
             $table->string('nisn', 20)->nullable();
-            $table->string('kelas', 15)->nullable();
-            $table->string('tahun_ajaran', 9)->nullable();
         });
     }
 
